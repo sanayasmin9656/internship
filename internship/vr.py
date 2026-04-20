@@ -1,0 +1,9 @@
+#name1="sana"
+#print(name)
+#age1=20
+#print(age1)
+#print(type(age1))
+#print(float(age1))
+#var1="46789"
+#print(var1)
+#print(float(var1))
